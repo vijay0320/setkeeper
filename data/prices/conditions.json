@@ -1,76 +1,76 @@
 {
- "updatedAt": "2026-11-27",
+ "updatedAt": "2026-11-28",
  "overall": {
   "LP": {
    "ratio": 0.91,
-   "pairs": 98324
+   "pairs": 101675
   },
   "MP": {
    "ratio": 0.69,
-   "pairs": 87549
+   "pairs": 90503
   },
   "HP": {
    "ratio": 0.51,
-   "pairs": 10811
+   "pairs": 11219
   },
   "DMG": {
    "ratio": 0.35,
-   "pairs": 6795
+   "pairs": 7051
   }
  },
  "bands": {
   "under10": {
    "LP": {
     "ratio": 0.91,
-    "pairs": 83423
+    "pairs": 86297
    },
    "MP": {
     "ratio": 0.69,
-    "pairs": 68935
+    "pairs": 71279
    },
    "HP": {
     "ratio": 0.51,
-    "pairs": 7893
+    "pairs": 8207
    },
    "DMG": {
-    "ratio": 0.39,
-    "pairs": 4844
+    "ratio": 0.4,
+    "pairs": 5036
    }
   },
   "10to100": {
    "LP": {
     "ratio": 0.9,
-    "pairs": 13481
+    "pairs": 13916
    },
    "MP": {
     "ratio": 0.65,
-    "pairs": 17281
+    "pairs": 17849
    },
    "HP": {
     "ratio": 0.5,
-    "pairs": 2703
+    "pairs": 2789
    },
    "DMG": {
     "ratio": 0.34,
-    "pairs": 1820
+    "pairs": 1880
    }
   },
   "over100": {
    "LP": {
     "ratio": 0.86,
-    "pairs": 1420
+    "pairs": 1462
    },
    "MP": {
     "ratio": 0.65,
-    "pairs": 1333
+    "pairs": 1375
    },
    "HP": {
     "ratio": 0.5,
-    "pairs": 215
+    "pairs": 223
    },
    "DMG": {
     "ratio": 0.35,
-    "pairs": 131
+    "pairs": 135
    }
   }
  },
@@ -2332,6 +2332,84 @@
      "DMG": {
       "ratio": 0.5,
       "pairs": 186
+     }
+    }
+   },
+   "priced": "shop-currency"
+  },
+  {
+   "day": "2026-11-28",
+   "overall": {
+    "MP": {
+     "ratio": 0.69,
+     "pairs": 2954
+    },
+    "HP": {
+     "ratio": 0.51,
+     "pairs": 408
+    },
+    "DMG": {
+     "ratio": 0.37,
+     "pairs": 256
+    },
+    "LP": {
+     "ratio": 0.91,
+     "pairs": 3351
+    }
+   },
+   "bands": {
+    "over100": {
+     "MP": {
+      "ratio": 0.65,
+      "pairs": 42
+     },
+     "LP": {
+      "ratio": 0.89,
+      "pairs": 42
+     },
+     "HP": {
+      "ratio": 0.5,
+      "pairs": 8
+     },
+     "DMG": {
+      "ratio": 0.32,
+      "pairs": 4
+     }
+    },
+    "10to100": {
+     "MP": {
+      "ratio": 0.65,
+      "pairs": 568
+     },
+     "HP": {
+      "ratio": 0.5,
+      "pairs": 86
+     },
+     "DMG": {
+      "ratio": 0.35,
+      "pairs": 60
+     },
+     "LP": {
+      "ratio": 0.9,
+      "pairs": 435
+     }
+    },
+    "under10": {
+     "MP": {
+      "ratio": 0.69,
+      "pairs": 2344
+     },
+     "HP": {
+      "ratio": 0.52,
+      "pairs": 314
+     },
+     "LP": {
+      "ratio": 0.91,
+      "pairs": 2874
+     },
+     "DMG": {
+      "ratio": 0.5,
+      "pairs": 192
      }
     }
    },
