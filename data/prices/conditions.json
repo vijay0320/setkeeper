@@ -1,158 +1,80 @@
 {
- "updatedAt": "2026-12-03",
+ "updatedAt": "2026-12-04",
  "overall": {
   "LP": {
    "ratio": 0.91,
-   "pairs": 102141
+   "pairs": 102278
   },
   "MP": {
    "ratio": 0.69,
-   "pairs": 90280
+   "pairs": 90193
   },
   "HP": {
    "ratio": 0.51,
-   "pairs": 11373
+   "pairs": 11399
   },
   "DMG": {
    "ratio": 0.35,
-   "pairs": 7159
+   "pairs": 7184
   }
  },
  "bands": {
   "under10": {
    "LP": {
     "ratio": 0.91,
-    "pairs": 86862
+    "pairs": 87019
    },
    "MP": {
     "ratio": 0.69,
-    "pairs": 71170
+    "pairs": 71110
    },
    "HP": {
     "ratio": 0.51,
-    "pairs": 8427
+    "pairs": 8473
    },
    "DMG": {
-    "ratio": 0.4,
-    "pairs": 5197
+    "ratio": 0.41,
+    "pairs": 5236
    }
   },
   "10to100": {
    "LP": {
     "ratio": 0.9,
-    "pairs": 13841
+    "pairs": 13824
    },
    "MP": {
     "ratio": 0.65,
-    "pairs": 17736
+    "pairs": 17712
    },
    "HP": {
     "ratio": 0.5,
-    "pairs": 2732
+    "pairs": 2714
    },
    "DMG": {
     "ratio": 0.35,
-    "pairs": 1837
+    "pairs": 1826
    }
   },
   "over100": {
    "LP": {
     "ratio": 0.87,
-    "pairs": 1438
+    "pairs": 1435
    },
    "MP": {
     "ratio": 0.65,
-    "pairs": 1374
+    "pairs": 1371
    },
    "HP": {
     "ratio": 0.5,
-    "pairs": 214
+    "pairs": 212
    },
    "DMG": {
     "ratio": 0.34,
-    "pairs": 125
+    "pairs": 122
    }
   }
  },
  "days": [
-  {
-   "day": "2026-11-03",
-   "overall": {
-    "MP": {
-     "ratio": 0.69,
-     "pairs": 3024
-    },
-    "HP": {
-     "ratio": 0.5,
-     "pairs": 360
-    },
-    "DMG": {
-     "ratio": 0.35,
-     "pairs": 228
-    },
-    "LP": {
-     "ratio": 0.91,
-     "pairs": 3235
-    }
-   },
-   "bands": {
-    "over100": {
-     "MP": {
-      "ratio": 0.65,
-      "pairs": 46
-     },
-     "LP": {
-      "ratio": 0.86,
-      "pairs": 49
-     },
-     "HP": {
-      "ratio": 0.5,
-      "pairs": 8
-     },
-     "DMG": {
-      "ratio": 0.35,
-      "pairs": 5
-     }
-    },
-    "10to100": {
-     "MP": {
-      "ratio": 0.65,
-      "pairs": 590
-     },
-     "HP": {
-      "ratio": 0.5,
-      "pairs": 97
-     },
-     "DMG": {
-      "ratio": 0.35,
-      "pairs": 63
-     },
-     "LP": {
-      "ratio": 0.9,
-      "pairs": 449
-     }
-    },
-    "under10": {
-     "MP": {
-      "ratio": 0.69,
-      "pairs": 2388
-     },
-     "HP": {
-      "ratio": 0.51,
-      "pairs": 255
-     },
-     "LP": {
-      "ratio": 0.91,
-      "pairs": 2737
-     },
-     "DMG": {
-      "ratio": 0.37,
-      "pairs": 160
-     }
-    }
-   },
-   "priced": "shop-currency"
-  },
   {
    "day": "2026-11-04",
    "overall": {
@@ -2410,6 +2332,84 @@
      "DMG": {
       "ratio": 0.5,
       "pairs": 200
+     }
+    }
+   },
+   "priced": "shop-currency"
+  },
+  {
+   "day": "2026-12-04",
+   "overall": {
+    "MP": {
+     "ratio": 0.69,
+     "pairs": 2937
+    },
+    "HP": {
+     "ratio": 0.51,
+     "pairs": 386
+    },
+    "DMG": {
+     "ratio": 0.35,
+     "pairs": 253
+    },
+    "LP": {
+     "ratio": 0.91,
+     "pairs": 3372
+    }
+   },
+   "bands": {
+    "over100": {
+     "MP": {
+      "ratio": 0.65,
+      "pairs": 43
+     },
+     "LP": {
+      "ratio": 0.85,
+      "pairs": 46
+     },
+     "HP": {
+      "ratio": 0.5,
+      "pairs": 6
+     },
+     "DMG": {
+      "ratio": 0.32,
+      "pairs": 2
+     }
+    },
+    "10to100": {
+     "MP": {
+      "ratio": 0.65,
+      "pairs": 566
+     },
+     "HP": {
+      "ratio": 0.5,
+      "pairs": 79
+     },
+     "DMG": {
+      "ratio": 0.35,
+      "pairs": 52
+     },
+     "LP": {
+      "ratio": 0.9,
+      "pairs": 432
+     }
+    },
+    "under10": {
+     "MP": {
+      "ratio": 0.69,
+      "pairs": 2328
+     },
+     "HP": {
+      "ratio": 0.51,
+      "pairs": 301
+     },
+     "LP": {
+      "ratio": 0.91,
+      "pairs": 2894
+     },
+     "DMG": {
+      "ratio": 0.5,
+      "pairs": 199
      }
     }
    },
