@@ -3,34 +3,34 @@
  "overall": {
   "LP": {
    "ratio": 0.91,
-   "pairs": 102273
+   "pairs": 102283
   },
   "MP": {
    "ratio": 0.69,
-   "pairs": 90607
+   "pairs": 90612
   },
   "HP": {
    "ratio": 0.51,
-   "pairs": 11775
+   "pairs": 11777
   },
   "DMG": {
    "ratio": 0.35,
-   "pairs": 7384
+   "pairs": 7383
   }
  },
  "bands": {
   "under10": {
    "LP": {
     "ratio": 0.91,
-    "pairs": 87332
+    "pairs": 87337
    },
    "MP": {
     "ratio": 0.69,
-    "pairs": 71677
+    "pairs": 71680
    },
    "HP": {
     "ratio": 0.51,
-    "pairs": 8940
+    "pairs": 8941
    },
    "DMG": {
     "ratio": 0.45,
@@ -40,19 +40,19 @@
   "10to100": {
    "LP": {
     "ratio": 0.9,
-    "pairs": 13543
+    "pairs": 13548
    },
    "MP": {
     "ratio": 0.65,
-    "pairs": 17598
+    "pairs": 17599
    },
    "HP": {
     "ratio": 0.5,
-    "pairs": 2621
+    "pairs": 2622
    },
    "DMG": {
     "ratio": 0.35,
-    "pairs": 1716
+    "pairs": 1715
    }
   },
   "over100": {
@@ -62,7 +62,7 @@
    },
    "MP": {
     "ratio": 0.65,
-    "pairs": 1332
+    "pairs": 1333
    },
    "HP": {
     "ratio": 0.5,
@@ -2342,26 +2342,26 @@
    "overall": {
     "MP": {
      "ratio": 0.69,
-     "pairs": 3092
+     "pairs": 3097
     },
     "DMG": {
      "ratio": 0.35,
-     "pairs": 244
+     "pairs": 243
     },
     "HP": {
      "ratio": 0.51,
-     "pairs": 396
+     "pairs": 398
     },
     "LP": {
      "ratio": 0.91,
-     "pairs": 3330
+     "pairs": 3340
     }
    },
    "bands": {
     "over100": {
      "MP": {
       "ratio": 0.65,
-      "pairs": 39
+      "pairs": 40
      },
      "LP": {
       "ratio": 0.85,
@@ -2379,37 +2379,37 @@
     "10to100": {
      "MP": {
       "ratio": 0.65,
-      "pairs": 587
+      "pairs": 588
      },
      "DMG": {
       "ratio": 0.35,
-      "pairs": 50
+      "pairs": 49
      },
      "HP": {
       "ratio": 0.5,
-      "pairs": 84
+      "pairs": 85
      },
      "LP": {
       "ratio": 0.9,
-      "pairs": 430
+      "pairs": 435
      }
     },
     "under10": {
      "MP": {
       "ratio": 0.69,
-      "pairs": 2466
+      "pairs": 2469
      },
      "HP": {
       "ratio": 0.52,
-      "pairs": 305
+      "pairs": 306
+     },
+     "LP": {
+      "ratio": 0.91,
+      "pairs": 2862
      },
      "DMG": {
       "ratio": 0.5,
       "pairs": 191
-     },
-     "LP": {
-      "ratio": 0.91,
-      "pairs": 2857
      }
     }
    },
